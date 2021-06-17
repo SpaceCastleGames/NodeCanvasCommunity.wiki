@@ -1,11 +1,7 @@
 Welcome to the NodeCanvasCommunity wiki!
 
 Tasks are organized in folders by category.
-# Categories:
-
-
-
-
+# NodeCanvas Tasks:
 
 | Category  | Description|
 | ------------- | ------------- |
