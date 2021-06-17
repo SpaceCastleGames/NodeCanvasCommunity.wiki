@@ -11,4 +11,4 @@ Tasks are organized in folders by category.
 | ------------- | ------------- |
 | [Rewired Tasks](https://github.com/SpaceCastleGames/NodeCanvasCommunity/tree/main/Rewired)  | Asset: [Rewired](https://assetstore.unity.com/packages/tools/utilities/rewired-21676) |
 | [LeanPool Tasks](https://github.com/SpaceCastleGames/NodeCanvasCommunity/tree/main/LeanPool)  | Asset: [LeanPool](https://assetstore.unity.com/packages/tools/utilities/lean-pool-35666)  |
-| [TextMeshPro Tasks](https://github.com/SpaceCastleGames/NodeCanvasCommunity/tree/main/TextMeshPro)  | [TextMeshPro](https://docs.unity3d.com/Manual/com.unity.textmeshpro.html)  |
+| [TextMeshPro Tasks](https://github.com/SpaceCastleGames/NodeCanvasCommunity/tree/main/TextMeshPro)  | Info: [TextMeshPro](https://docs.unity3d.com/Manual/com.unity.textmeshpro.html)  |
