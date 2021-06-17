@@ -1,5 +1,7 @@
 Welcome to the NodeCanvasCommunity wiki!
 
+[NodeCanvas Official Documentation](https://nodecanvas.paradoxnotion.com/documentation/)
+
 Tasks are organized in folders by category.
 # NodeCanvas Tasks:
 
